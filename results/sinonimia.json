@@ -1,0 +1,114 @@
+{
+  "pares_relacionados": [
+    {
+      "producto_1": "Grassmilk 2% Reduced Fat Milk",
+      "producto_2": "Organic 2% Reduced Fat Milk",
+      "similitud": 0.996842622756958
+    },
+    {
+      "producto_1": "Organic 2% Reduced Fat Milk",
+      "producto_2": "Ultra-Filtered Whole Milk",
+      "similitud": 0.7230834364891052
+    },
+    {
+      "producto_1": "Plain Whole Milk Yogurt",
+      "producto_2": "Vanilla Whole Milk Yogurt",
+      "similitud": 0.9622728824615479
+    },
+    {
+      "producto_1": "Organic Plain Whole Milk Yogurt",
+      "producto_2": "Plain Whole Milk Yogurt",
+      "similitud": 0.9848625659942627
+    },
+    {
+      "producto_1": "Organic Plain Greek Yogurt",
+      "producto_2": "Traditional Plain Greek Yogurt",
+      "similitud": 0.9755697846412659
+    },
+    {
+      "producto_1": "Hass Avocados",
+      "producto_2": "Small Hass Avocado",
+      "similitud": 0.8954870700836182
+    },
+    {
+      "producto_1": "Organic Wild Blueberries",
+      "producto_2": "Frozen Organic Blueberries",
+      "similitud": 0.8180803060531616
+    },
+    {
+      "producto_1": "Sharp Cheddar",
+      "producto_2": "Extra Sharp Cheddar Cheese",
+      "similitud": 0.9060220122337341
+    },
+    {
+      "producto_1": "Grade A Large Brown Eggs",
+      "producto_2": "Organic Large Brown Eggs",
+      "similitud": 0.5926418900489807
+    },
+    {
+      "producto_1": "Organic Thin Sliced 100% Whole Wheat Bread",
+      "producto_2": "Soft Honey Whole Wheat Bread",
+      "similitud": 0.5515875816345215
+    },
+    {
+      "producto_1": "Sicilian Extra Virgin Olive Oil",
+      "producto_2": "California Select Extra Virgin Olive Oil",
+      "similitud": 0.9701441526412964
+    }
+  ],
+  "pares_no_relacionados": [
+    {
+      "producto_1": "Ultra-Filtered Whole Milk",
+      "producto_2": "Geranium Liquid Dish Soap",
+      "similitud": 0.3760572373867035
+    },
+    {
+      "producto_1": "Organic Plain Greek Yogurt",
+      "producto_2": "Awesome Strength Paper Towels",
+      "similitud": 0.5820597410202026
+    },
+    {
+      "producto_1": "Organic Baby Spinach",
+      "producto_2": "HE Turbo Powder Original  Laundry Detergent",
+      "similitud": 0.6170918941497803
+    },
+    {
+      "producto_1": "Hass Avocados",
+      "producto_2": "Aluminum Foil Roll",
+      "similitud": 0.4773160219192505
+    },
+    {
+      "producto_1": "Sharp Cheddar",
+      "producto_2": "Toilet Paper CleanCare Rolls",
+      "similitud": 0.4461137354373932
+    },
+    {
+      "producto_1": "Organic Wild Blueberries",
+      "producto_2": "Original Glass Cleaner",
+      "similitud": 0.5781919956207275
+    },
+    {
+      "producto_1": "Organic Thin Sliced 100% Whole Wheat Bread",
+      "producto_2": "Mountain Stream Fabric Softener",
+      "similitud": 0.3715669512748718
+    },
+    {
+      "producto_1": "Grade A Large Brown Eggs",
+      "producto_2": "Aluminum Foil Roll",
+      "similitud": 0.4233311414718628
+    },
+    {
+      "producto_1": "Vanilla Whole Milk Yogurt",
+      "producto_2": "Spray Bottle Glass Cleaner",
+      "similitud": 0.6676990985870361
+    },
+    {
+      "producto_1": "Sicilian Extra Virgin Olive Oil",
+      "producto_2": "Gold Antibacterial Hand Soap",
+      "similitud": 0.6893045902252197
+    }
+  ],
+  "promedio_relacionados": 0.8524176640944048,
+  "promedio_no_relacionados": 0.5228732407093049,
+  "diferencia_discriminativa": 0.3295444233850999
+}
